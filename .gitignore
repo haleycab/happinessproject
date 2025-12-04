@@ -1,0 +1,10 @@
+# Exclude these specific notebooks
+world-happiness-report-comprehensive-analysis.ipynb
+world-happiness.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
