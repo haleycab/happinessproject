@@ -2,6 +2,9 @@
 world-happiness-report-comprehensive-analysis.ipynb
 world-happiness.ipynb
 
+# Data files (CSV)
+*.csv
+
 # Python cache
 __pycache__/
 *.pyc
