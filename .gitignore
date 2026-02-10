@@ -1,14 +1,14 @@
-# Exclude these specific notebooks
+# CSV files
+*.csv
+
+# Other notebooks
 world-happiness-report-comprehensive-analysis.ipynb
 world-happiness.ipynb
-
-# Data files (CSV)
-*.csv
+hofstede_cultural_dim.ipynb
 
 # Python cache
 __pycache__/
 *.pyc
 
-# Jupyter Notebook checkpoints
+# Jupyter checkpoints
 .ipynb_checkpoints/
-EVS_WVS_Joint_Csv_v5_0.csv
